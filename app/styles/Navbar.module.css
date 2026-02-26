@@ -1,0 +1,5 @@
+.list:hover{
+    text-decoration: none;
+    transition: .8s;
+    border-bottom: 3px solid transparent;
+  }
