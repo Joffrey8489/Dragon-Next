@@ -4,7 +4,7 @@ import styles from '../styles/Navbar.module.css'
 
 export default function Navbar(){
     return(
-<nav className="bg-black/40 mx-10 text-white">
+<nav className="fixed top-0 left-0 w-full z-50 bg-black/40 text-white">
 
 
 <div className="flex flex-col items-center py-3 md:hidden">

@@ -69,7 +69,7 @@ shadow-lg hover:shadow-orange-500/40 transition-all duration-500">
   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 />
 
-<div className="max-w-6xl mx-auto text-center px-4">
+<div className="max-w-6xl mx-auto text-center  px-4">
 
   <h1 className="text-3xl sm:text-4xl font-extrabold text-orange-500 mb-4 animate-pulse">
     Conecte-se Comigo
